@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration Form</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f2f2;
+            margin: 20px;
+        }
+
+        h2 {
+            text-align: center;
+            color: darkblue;
+        }
+
+        h3 {
+            text-align: center;
+            color: #333;
+        }
+
+        p {
+            text-align: center;
+            color: gray;
+        }
+
+        form {
+            background-color: white;
+            width: 60%;
+            margin: auto;
+            padding: 25px;
+            border: 1px solid lightgray;
+            border-radius: 10px;
+        }
+
+        fieldset {
+            border: 1px solid gray;
+            border-radius: 5px;
+            padding: 15px;
+        }
+
+        legend {
+            font-weight: bold;
+            color: darkblue;
+        }
+
+        label {
+            font-weight: bold;
+        }
+
+        input[type="text"],
+        input[type="email"],
+        input[type="tel"],
+        input[type="date"],
+        input[type="url"],
+        select,
+        textarea {
+            width: 100%;
+            padding: 8px;
+            margin-top: 5px;
+            border: 1px solid gray;
+            border-radius: 4px;
+            box-sizing: border-box;
+        }
+
+        input[type="radio"],
+        input[type="checkbox"] {
+            margin: 5px;
+        }
+
+        button {
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button[type="submit"] {
+            background-color: darkblue;
+            color: white;
+        }
+
+        button[type="reset"] {
+            background-color: gray;
+            color: white;
+        }
+
+        button:hover {
+            opacity: 0.8;
+        }
+
+        @media (max-width: 600px) {
+            form {
+                width: 90%;
+                padding: 15px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <h2>Parul University</h2>
+    <h3>Student Registration Form</h3>
+
+    <p>Department of Computer Science & Engineering</p>
+
+    <hr>
+
+    <form>
+
+        <!-- Personal Information -->
+        <fieldset>
+            <legend>Personal Information</legend>
+
+            <label>Full Name:</label>
+            <input type="text" placeholder="Enter full name" required>
+            <br><br>
+
+            <label>Enrollment Number:</label>
+            <input type="text" required>
+            <br><br>
+
+            <label>Email:</label>
+            <input type="email" required>
+            <br><br>
+
+            <label>Mobile Number:</label>
+            <input type="tel" required>
+            <br><br>
+
+            <label>Date of Birth:</label>
+            <input type="date">
+            <br><br>
+
+            <label>Gender:</label>
+            <input type="radio" name="gender" value="Male"> Male
+            <input type="radio" name="gender" value="Female"> Female
+            <input type="radio" name="gender" value="Other"> Other
+
+            <br><br>
+
+            <label>Address:</label>
+            <br>
+            <textarea rows="5" cols="30"></textarea>
+
+        </fieldset>
+
+        <br>
+
+        <!-- Academic Information -->
+        <fieldset>
+            <legend>Academic Information</legend>
+
+            <label>Branch:</label>
+            <select required>
+                <option value="">Select Branch</option>
+                <option>CSE</option>
+                <option>IT</option>
+                <option>Mechanical</option>
+                <option>Civil</option>
+                <option>Electrical</option>
+            </select>
+
+            <br><br>
+
+            <label>Semester:</label>
+            <select>
+                <option>1st Semester</option>
+                <option>2nd Semester</option>
+                <option>3rd Semester</option>
+                <option>4th Semester</option>
+                <option>5th Semester</option>
+                <option selected>6th Semester</option>
+                <option>7th Semester</option>
+                <option>8th Semester</option>
+            </select>
+
+            <br><br>
+
+            <label>Division:</label>
+            <input type="text" value="6CSE6">
+
+            <br><br>
+
+            <label>Technical Skills:</label>
+            <br>
+
+            <input type="checkbox" name="skills" value="HTML"> HTML
+            <input type="checkbox" name="skills" value="CSS"> CSS
+            <input type="checkbox" name="skills" value="JavaScript"> JavaScript
+            <input type="checkbox" name="skills" value="Python"> Python
+            <input type="checkbox" name="skills" value="Java"> Java
+            <input type="checkbox" name="skills" value="SQL"> SQL
+
+            <br><br>
+
+            <label>GitHub Profile:</label>
+            <input type="url" placeholder="https://github.com/username">
+
+            <br><br>
+
+            <label>Upload Resume:</label>
+            <input type="file" accept=".pdf,.doc,.docx">
+
+            <br><br>
+
+        </fieldset>
+
+        <br>
+
+        <!-- Additional Information -->
+        <fieldset>
+            <legend>Additional Information</legend>
+
+            <label>Why do you want to register?</label>
+            <br><br>
+
+            <textarea rows="4" cols="40"
+            placeholder="Enter your reason here"></textarea>
+
+        </fieldset>
+
+        <br>
+
+        <input type="checkbox" required>
+        I confirm that the above information is correct.
+
+        <br><br>
+
+        <button type="submit">Submit Registration</button>
+        <button type="reset">Reset Form</button>
+
+    </form>
+
+</body>
+</html>
